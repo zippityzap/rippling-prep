@@ -1,0 +1,65 @@
+{
+  "rules": [
+    {
+      "ruleId": 1,
+      "type": "AMOUNT_LIMIT",
+      "maxAmount": 1000
+    },
+    {
+      "ruleId": 2,
+      "type": "SELLER_TYPE_LIMIT",
+      "sellerType": "RESTAURANT",
+      "maxAmount": 500
+    },
+    {
+      "ruleId": 3,
+      "type": "DISALLOWED_TYPE",
+      "expenseType": "ENTERTAINMENT"
+    },
+    {
+      "ruleId": 4,
+      "type": "COMBINED",
+      "expenseType": "TRAVEL",
+      "sellerType": "HOTEL",
+      "maxAmount": 2000
+    }
+  ],
+  "expenses": [
+    {
+      "expenseId": 1,
+      "expenseType": "MEAL",
+      "amount": 1500,
+      "sellerType": "RESTAURANT",
+      "sellerName": "Fine Dining"
+    },
+    {
+      "expenseId": 2,
+      "expenseType": "MEAL",
+      "amount": 400,
+      "sellerType": "RESTAURANT",
+      "sellerName": "Cafe"
+    },
+    {
+      "expenseId": 3,
+      "expenseType": "ENTERTAINMENT",
+      "amount": 100,
+      "sellerType": "VENUE",
+      "sellerName": "Concert Hall"
+    },
+    {
+      "expenseId": 4,
+      "expenseType": "TRAVEL",
+      "amount": 2500,
+      "sellerType": "HOTEL",
+      "sellerName": "Luxury Hotel"
+    },
+    {
+      "expenseId": 5,
+      "expenseType": "EQUIPMENT",
+      "amount": 800,
+      "sellerType": "VENDOR",
+      "sellerName": "Tech Store"
+    }
+  ]
+}
+
